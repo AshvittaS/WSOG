@@ -216,15 +216,6 @@ python tests/test_ogsc.py data/images_background        # needs Omniglot
 python tests/test_properties.py data/images_background  # needs Omniglot
 ```
 
-Each prints `PASS` / `FAIL` per check.
-
-## Documentation
-
-- [docs/DESIGN.md](docs/DESIGN.md): the method, objective, proofs, experiment protocol and all results.
-- [docs/IMPLEMENTATION_NOTES.md](docs/IMPLEMENTATION_NOTES.md): problems in the original derivation and the fixes used in the code.
-- [docs/analysis/BENCHMARK.md](docs/analysis/BENCHMARK.md): the 10-seed benchmark, writer-style sweep, scale and sensitivity.
-- [docs/analysis/](docs/analysis/): ablations, writer-round convergence, the digits gap, neighbour purity.
-- [papers/README.md](papers/README.md): related work, grouped by its relation to WSOG, with BibTeX.
 
 ## License
 
