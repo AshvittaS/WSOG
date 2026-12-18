@@ -1,0 +1,3 @@
+ogsc_transductive {'acc': 0.834, 'nmi': 0.935, 'ari': 0.764, 'purity': 0.852, 'k': 155.0, 'writer_leak_nmi': 0.036, 'writer_leak_within_class': nan, 'seconds': 4596.99, 'n_pairs': 128630, 'components': 1, 'mean_shrink_same': 0.663, 'mean_shrink_diff': 0.721, 'between_class_edge_frac': 0.183}
+pixel_kmeans 0.479
+varifold_kmeans_gauge 0.645

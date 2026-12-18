@@ -1,0 +1,5 @@
+# Deep baselines (SimCLR, SupCon, SCAN, IIC) and the analysis scripts.
+# For a CUDA build pick the matching index, e.g.
+#   pip install torch --index-url https://download.pytorch.org/whl/cu121
+-r requirements.txt
+torch>=2.1

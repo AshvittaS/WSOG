@@ -1,0 +1,20 @@
+{
+ "simclr_kmeans": {
+  "acc": 0.7948717948717948,
+  "nmi": 0.9096664687713014,
+  "ari": 0.7236775524502744,
+  "purity": 0.8205128205128205,
+  "k": 26.0,
+  "writer_leak_nmi": 0.05801038415800634,
+  "writer_leak_within_class": NaN
+ },
+ "simclr_spectral": {
+  "acc": 0.7564102564102564,
+  "nmi": 0.8803185827935519,
+  "ari": 0.6712430121670503,
+  "purity": 0.7884615384615384,
+  "k": 26.0,
+  "writer_leak_nmi": 0.07926909982149345,
+  "writer_leak_within_class": NaN
+ }
+}

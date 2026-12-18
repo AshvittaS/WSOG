@@ -1,0 +1,9 @@
+loaded 600 glyphs, 10 labels, 30 writers, K=10
+temperature T=12.80
+featurised in 0.5s, max points 64, D=128
+train writers 21 (420 glyphs), test writers 9 (180 glyphs)
+OT-WG[full] train {'acc': 0.305, 'nmi': 0.267, 'ari': 0.076, 'purity': 0.307, 'k': 9.0, 'writer_leak_nmi': 0.125, 'writer_leak_within_class': 0.299}
+OT-WG[full] test  {'acc': 0.261, 'nmi': 0.247, 'ari': 0.057, 'purity': 0.278, 'k': 8.0, 'writer_leak_nmi': 0.15, 'writer_leak_within_class': 0.414} 165s
+OT-WG[no_logdet] train {'acc': 0.46, 'nmi': 0.428, 'ari': 0.216, 'purity': 0.474, 'k': 10.0, 'writer_leak_nmi': 0.092, 'writer_leak_within_class': 0.34}
+OT-WG[no_logdet] test  {'acc': 0.422, 'nmi': 0.4, 'ari': 0.152, 'purity': 0.45, 'k': 10.0, 'writer_leak_nmi': 0.139, 'writer_leak_within_class': 0.425} 154s
+wrote runs/femnist/digits_seed0/otwg

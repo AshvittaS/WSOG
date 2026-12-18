@@ -1,0 +1,56 @@
+{
+ "simclr_kmeans": {
+  "acc": 0.6367521367521367,
+  "nmi": 0.7611257291373166,
+  "ari": 0.4693021235499953,
+  "purity": 0.6623931623931624,
+  "k": 26.0,
+  "writer_leak_nmi": 0.13472857972805996,
+  "writer_leak_within_class": NaN
+ },
+ "simclr_spectral": {
+  "acc": 0.6068376068376068,
+  "nmi": 0.7598134418206317,
+  "ari": 0.4655813823389556,
+  "purity": 0.6367521367521367,
+  "k": 26.0,
+  "writer_leak_nmi": 0.1447398273334788,
+  "writer_leak_within_class": NaN
+ },
+ "scan": {
+  "acc": 0.7350427350427351,
+  "nmi": 0.8286484647387813,
+  "ari": 0.5997261297149259,
+  "purity": 0.7350427350427351,
+  "k": 26.0,
+  "writer_leak_nmi": 0.09356814455509763,
+  "writer_leak_within_class": NaN
+ },
+ "iic": {
+  "acc": 0.2948717948717949,
+  "nmi": 0.5743979010472777,
+  "ari": 0.2214083773408653,
+  "purity": 0.2948717948717949,
+  "k": 10.0,
+  "writer_leak_nmi": 0.05313115283744388,
+  "writer_leak_within_class": NaN
+ },
+ "supcon_kmeans": {
+  "acc": 0.9572649572649573,
+  "nmi": 0.9623107410291535,
+  "ari": 0.912539808823217,
+  "purity": 0.9572649572649573,
+  "k": 26.0,
+  "writer_leak_nmi": 0.01765859981966925,
+  "writer_leak_within_class": NaN
+ },
+ "supcon_spectral": {
+  "acc": 0.9572649572649573,
+  "nmi": 0.9623899062594137,
+  "ari": 0.9131343734367774,
+  "purity": 0.9572649572649573,
+  "k": 26.0,
+  "writer_leak_nmi": 0.017463774405224595,
+  "writer_leak_within_class": NaN
+ }
+}

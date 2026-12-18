@@ -1,0 +1,127 @@
+{
+ "config": {
+  "omniglot": null,
+  "femnist": "/tmp/wscc_data/femnist",
+  "femnist_kind": "digits",
+  "femnist_writers": 30,
+  "femnist_per": 2,
+  "alphabets": [
+   "Latin"
+  ],
+  "synthetic_writers": 0,
+  "train_writers": 0.7,
+  "seed": 1,
+  "grid": 8,
+  "n_orient": 2,
+  "variants": [
+   "wsog",
+   "wsog_transductive",
+   "ogsc",
+   "ogsc_euclid_graph",
+   "ogsc_transductive"
+  ],
+  "s2_rule": 0.5,
+  "knn": 6,
+  "n_outer": 3,
+  "out": "/kaggle/working/otwg/runs/kaggle/femnist_digits_seed1"
+ },
+ "K": 10,
+ "n_test": 180,
+ "baselines": {
+  "pixel_kmeans": {
+   "acc": 0.4722222222222222,
+   "nmi": 0.3676549665646595,
+   "ari": 0.197567594733139,
+   "purity": 0.4722222222222222,
+   "k": 10.0,
+   "writer_leak_nmi": 0.18454502352875404,
+   "writer_leak_within_class": 0.5629379704416764
+  },
+  "varifold_kmeans_gauge": {
+   "acc": 0.5611111111111111,
+   "nmi": 0.5907587502133489,
+   "ari": 0.34038963108326836,
+   "purity": 0.5888888888888889,
+   "k": 10.0,
+   "writer_leak_nmi": 0.1271303608607328,
+   "writer_leak_within_class": 0.40024432390340153
+  }
+ },
+ "ogsc": {
+  "wsog": {
+   "acc": 0.8111111111111111,
+   "nmi": 0.7425363249573345,
+   "ari": 0.6333423086512092,
+   "purity": 0.8111111111111111,
+   "k": 10.0,
+   "writer_leak_nmi": 0.06915295549851276,
+   "writer_leak_within_class": 0.3003461531035882,
+   "seconds": 437.7406716346741,
+   "n_pairs": 3654,
+   "components": 1,
+   "mean_shrink_same": 91708.48209343254,
+   "mean_shrink_diff": 0.6108217690395829,
+   "between_class_edge_frac": 0.23458304882278105
+  },
+  "wsog_transductive": {
+   "acc": 0.8944444444444445,
+   "nmi": 0.8351782915883053,
+   "ari": 0.7810156030644579,
+   "purity": 0.8944444444444445,
+   "k": 10.0,
+   "writer_leak_nmi": 0.029594563992249155,
+   "writer_leak_within_class": 0.180443516484719,
+   "seconds": 1482.7822506427765,
+   "n_pairs": 12288,
+   "components": 1,
+   "mean_shrink_same": 11828.250804348081,
+   "mean_shrink_diff": 0.6306413819347189,
+   "between_class_edge_frac": 0.1263252953497707
+  },
+  "ogsc": {
+   "acc": 0.8055555555555556,
+   "nmi": 0.7402797742571335,
+   "ari": 0.6380508118280647,
+   "purity": 0.8055555555555556,
+   "k": 10.0,
+   "writer_leak_nmi": 0.06354476692660678,
+   "writer_leak_within_class": 0.2873995135842769,
+   "seconds": 146.38700819015503,
+   "n_pairs": 3654,
+   "components": 1,
+   "mean_shrink_same": 0.48938772038103906,
+   "mean_shrink_diff": 0.6134509738307212,
+   "between_class_edge_frac": 0.2423474641266758
+  },
+  "ogsc_euclid_graph": {
+   "acc": 0.6888888888888889,
+   "nmi": 0.6892168352816649,
+   "ari": 0.5124526612316475,
+   "purity": 0.7333333333333333,
+   "k": 10.0,
+   "writer_leak_nmi": 0.09728487204510085,
+   "writer_leak_within_class": 0.3429852778078125,
+   "seconds": 17.824764490127563,
+   "n_pairs": 3654,
+   "components": 1,
+   "mean_shrink_same": 0.998812351543943,
+   "mean_shrink_diff": 1.0,
+   "between_class_edge_frac": 0.30040966609486464
+  },
+  "ogsc_transductive": {
+   "acc": 0.7888888888888889,
+   "nmi": 0.8149314747713933,
+   "ari": 0.702418397196397,
+   "purity": 0.8333333333333334,
+   "k": 10.0,
+   "writer_leak_nmi": 0.052658180230184995,
+   "writer_leak_within_class": 0.20192451518312232,
+   "seconds": 493.81136560440063,
+   "n_pairs": 12288,
+   "components": 1,
+   "mean_shrink_same": 0.4937571830258822,
+   "mean_shrink_diff": 0.6305009926278886,
+   "between_class_edge_frac": 0.134411305382337
+  }
+ }
+}

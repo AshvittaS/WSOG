@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Datasets (downloaded by the notebook or the commands in the README)
+data/*
+!data/.gitkeep
+
+# Large or regenerable outputs
+runs/deep/*.pt
+*.zip
+*.tar.bz2
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Related-paper PDFs (kept locally; see papers/README.md for links)
+papers/**/*.pdf
+
+# Journal manuscript (unpublished; kept locally until it is accepted)
+papers/Pattern_Recongition/

@@ -1,0 +1,6 @@
+simclr_kmeans 0.744 0.879
+simclr_spectral 0.798 0.886
+scan 0.837 0.903
+iic 0.31 0.63
+supcon_kmeans 0.86 0.929
+supcon_spectral 0.899 0.946

@@ -1,0 +1,3 @@
+wsog_transductive {'acc': 0.829, 'nmi': 0.932, 'ari': 0.759, 'purity': 0.847, 'k': 156.0, 'writer_leak_nmi': 0.039, 'writer_leak_within_class': nan, 'seconds': 14698.522, 'n_pairs': 128576, 'components': 1, 'mean_shrink_same': 0.664, 'mean_shrink_diff': 0.719, 'between_class_edge_frac': 0.172}
+pixel_kmeans 0.46
+varifold_kmeans_gauge 0.651

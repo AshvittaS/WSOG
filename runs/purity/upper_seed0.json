@@ -1,0 +1,37 @@
+{
+ "kind": "upper",
+ "seed": 0,
+ "N": 780,
+ "n_test": 234,
+ "k": 10,
+ "simclr": {
+  "purity": 0.7538461538461538,
+  "mean_size": 10.0,
+  "frac_with_nbr": 1.0
+ },
+ "wsog": {
+  "purity": 0.6884615384615385,
+  "mean_size": 10.0,
+  "frac_with_nbr": 1.0
+ },
+ "intersect": {
+  "purity": 0.8859144542772861,
+  "mean_size": 3.735042735042735,
+  "frac_with_nbr": 0.9658119658119658
+ },
+ "union": {
+  "purity": 0.6923058385608993,
+  "mean_size": 16.264957264957264,
+  "frac_with_nbr": 1.0
+ },
+ "simclr_top3": {
+  "purity": 0.8176638176638176,
+  "mean_size": 3.0,
+  "frac_with_nbr": 1.0
+ },
+ "wsog_top3": {
+  "purity": 0.7962962962962962,
+  "mean_size": 3.0,
+  "frac_with_nbr": 1.0
+ }
+}

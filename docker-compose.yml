@@ -1,0 +1,21 @@
+services:
+  # Jupyter Lab with the experiments notebook: docker compose up notebook
+  notebook:
+    build: .
+    image: wsog
+    ports:
+      - "8888:8888"
+    volumes:
+      - ./data:/app/data
+      - ./runs:/app/runs
+      - ./notebooks:/app/notebooks
+
+  # One-off scripts: docker compose run --rm wsog python scripts/run_orbitgraph.py ...
+  wsog:
+    image: wsog
+    build: .
+    volumes:
+      - ./data:/app/data
+      - ./runs:/app/runs
+    entrypoint: []
+    command: ["python", "tests/test_wscc.py"]

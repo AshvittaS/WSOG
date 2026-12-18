@@ -1,0 +1,96 @@
+{
+ "config": {
+  "omniglot": "data/images_background",
+  "femnist": null,
+  "femnist_kind": "upper",
+  "femnist_writers": 30,
+  "femnist_per": 1,
+  "alphabets": [
+   "Latin"
+  ],
+  "synthetic_writers": 8,
+  "synthetic_strength": 2.0,
+  "train_writers": 0.7,
+  "seed": 3,
+  "grid": 8,
+  "n_orient": 2,
+  "variants": [
+   "wsog",
+   "ogsc",
+   "ogsc_euclid_graph"
+  ],
+  "s2_rule": 0.5,
+  "knn": 6,
+  "n_outer": 3,
+  "out": "runs/style_sweep/synthetic_s2.0_seed3"
+ },
+ "K": 26,
+ "n_test": 115,
+ "baselines": {
+  "pixel_kmeans": {
+   "acc": 0.28695652173913044,
+   "nmi": 0.5186039522549243,
+   "ari": 0.03305921846242926,
+   "purity": 0.34782608695652173,
+   "k": 26.0,
+   "writer_leak_nmi": 0.10689567749042954,
+   "writer_leak_within_class": 0.4536685828303373
+  },
+  "varifold_kmeans_gauge": {
+   "acc": 0.6347826086956522,
+   "nmi": 0.7776865627538218,
+   "ari": 0.4374257031608074,
+   "purity": 0.6782608695652174,
+   "k": 26.0,
+   "writer_leak_nmi": 0.16739986933401735,
+   "writer_leak_within_class": 0.49495362083834915
+  }
+ },
+ "ogsc": {
+  "wsog": {
+   "acc": 0.6521739130434783,
+   "nmi": 0.8082467589374527,
+   "ari": 0.4862124384538629,
+   "purity": 0.7304347826086957,
+   "k": 26.0,
+   "writer_leak_nmi": 0.14555486553764987,
+   "writer_leak_within_class": 0.44310610330170164,
+   "seconds": 294.8901286125183,
+   "n_pairs": 2384,
+   "components": 1,
+   "mean_shrink_same": 0.5450077285328226,
+   "mean_shrink_diff": 0.6526136875652155,
+   "between_class_edge_frac": 0.5432662048775556
+  },
+  "ogsc": {
+   "acc": 0.6260869565217392,
+   "nmi": 0.7979032151686004,
+   "ari": 0.4470951823994946,
+   "purity": 0.7130434782608696,
+   "k": 26.0,
+   "writer_leak_nmi": 0.1784757887488671,
+   "writer_leak_within_class": 0.44939772699856195,
+   "seconds": 96.26225304603577,
+   "n_pairs": 2384,
+   "components": 1,
+   "mean_shrink_same": 0.5793916401598105,
+   "mean_shrink_diff": 0.6483455677070907,
+   "between_class_edge_frac": 0.5741656239723536
+  },
+  "ogsc_euclid_graph": {
+   "acc": 0.6347826086956522,
+   "nmi": 0.7858723511535072,
+   "ari": 0.45939798316779135,
+   "purity": 0.6695652173913044,
+   "k": 26.0,
+   "writer_leak_nmi": 0.1847511595495098,
+   "writer_leak_within_class": 0.5081051429001737,
+   "seconds": 12.772783279418945,
+   "n_pairs": 2384,
+   "components": 1,
+   "mean_shrink_same": 0.9999999999999997,
+   "mean_shrink_diff": 1.0,
+   "between_class_edge_frac": 0.6092889488052949
+  }
+ }
+}

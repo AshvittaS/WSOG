@@ -1,0 +1,3 @@
+wsog {'acc': 0.812, 'nmi': 0.846, 'ari': 0.658, 'purity': 0.812, 'k': 26.0, 'writer_leak_nmi': 0.071, 'writer_leak_within_class': nan, 'seconds': 523.989, 'n_pairs': 4806, 'components': 1, 'mean_shrink_same': 0.582, 'mean_shrink_diff': 0.699, 'between_class_edge_frac': 0.357}
+pixel_kmeans 0.342
+varifold_kmeans_gauge 0.517

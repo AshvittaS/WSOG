@@ -1,0 +1,14 @@
+hog_kmeans 0.444 0.416 0s
+hog_spectral 0.45 0.411 0s
+pixel_spectral 0.35 0.359 0s
+tangent_spectral 0.472 0.478 1s
+Using cache found in /root/.cache/torch/hub/facebookresearch_dinov2_main
+/root/.cache/torch/hub/facebookresearch_dinov2_main/dinov2/layers/swiglu_ffn.py:51: UserWarning: xFormers is not available (SwiGLU)
+  warnings.warn("xFormers is not available (SwiGLU)")
+/root/.cache/torch/hub/facebookresearch_dinov2_main/dinov2/layers/attention.py:33: UserWarning: xFormers is not available (Attention)
+  warnings.warn("xFormers is not available (Attention)")
+/root/.cache/torch/hub/facebookresearch_dinov2_main/dinov2/layers/block.py:40: UserWarning: xFormers is not available (Block)
+  warnings.warn("xFormers is not available (Block)")
+dino_kmeans 0.539 0.514 14s
+dino_spectral 0.617 0.581 15s
+dino_spectral_transductive 0.65 0.67 16s

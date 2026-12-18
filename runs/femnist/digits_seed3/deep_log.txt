@@ -1,0 +1,2 @@
+simclr_kmeans 0.694 0.671
+simclr_spectral 0.711 0.732

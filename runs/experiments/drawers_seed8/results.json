@@ -1,0 +1,128 @@
+{
+ "config": {
+  "omniglot": "data/images_background",
+  "femnist": null,
+  "femnist_kind": "upper",
+  "femnist_writers": 30,
+  "femnist_per": 1,
+  "alphabets": [
+   "Latin"
+  ],
+  "synthetic_writers": 0,
+  "synthetic_strength": 1.0,
+  "train_writers": 0.7,
+  "seed": 8,
+  "grid": 8,
+  "n_orient": 2,
+  "variants": [
+   "wsog",
+   "wsog_transductive",
+   "ogsc",
+   "ogsc_euclid_graph",
+   "ogsc_transductive"
+  ],
+  "s2_rule": 0.5,
+  "knn": 6,
+  "n_outer": 3,
+  "out": "runs/experiments/drawers_seed8"
+ },
+ "K": 26,
+ "n_test": 156,
+ "baselines": {
+  "pixel_kmeans": {
+   "acc": 0.3333333333333333,
+   "nmi": 0.541162090346094,
+   "ari": 0.08731541777492434,
+   "purity": 0.3525641025641026,
+   "k": 26.0,
+   "writer_leak_nmi": 0.20774203055581839,
+   "writer_leak_within_class": NaN
+  },
+  "varifold_kmeans_gauge": {
+   "acc": 0.7307692307692307,
+   "nmi": 0.8553565027942593,
+   "ari": 0.6088985564563971,
+   "purity": 0.7564102564102564,
+   "k": 26.0,
+   "writer_leak_nmi": 0.08850109903497093,
+   "writer_leak_within_class": NaN
+  }
+ },
+ "ogsc": {
+  "wsog": {
+   "acc": 0.7884615384615384,
+   "nmi": 0.8706469944962939,
+   "ari": 0.665348166460651,
+   "purity": 0.8012820512820513,
+   "k": 26.0,
+   "writer_leak_nmi": 0.06720514689075338,
+   "writer_leak_within_class": NaN,
+   "seconds": 379.79350543022156,
+   "n_pairs": 3088,
+   "components": 1,
+   "mean_shrink_same": 12.99281092522463,
+   "mean_shrink_diff": 0.5814795094534237,
+   "between_class_edge_frac": 0.3958839604586889
+  },
+  "wsog_transductive": {
+   "acc": 0.8846153846153846,
+   "nmi": 0.9268742147235425,
+   "ari": 0.8038704875325642,
+   "purity": 0.8974358974358975,
+   "k": 26.0,
+   "writer_leak_nmi": 0.02969353860056221,
+   "writer_leak_within_class": NaN,
+   "seconds": 1199.5281975269318,
+   "n_pairs": 9794,
+   "components": 1,
+   "mean_shrink_same": 23330.54179995008,
+   "mean_shrink_diff": 0.5811787825035161,
+   "between_class_edge_frac": 0.10683301107541256
+  },
+  "ogsc": {
+   "acc": 0.7884615384615384,
+   "nmi": 0.8668725145076038,
+   "ari": 0.6602389781623403,
+   "purity": 0.8012820512820513,
+   "k": 26.0,
+   "writer_leak_nmi": 0.07782715689670622,
+   "writer_leak_within_class": NaN,
+   "seconds": 126.40744853019714,
+   "n_pairs": 3088,
+   "components": 1,
+   "mean_shrink_same": 0.5089026665193987,
+   "mean_shrink_diff": 0.5822751822729741,
+   "between_class_edge_frac": 0.4072791047956831
+  },
+  "ogsc_euclid_graph": {
+   "acc": 0.7756410256410257,
+   "nmi": 0.8557613467126587,
+   "ari": 0.6345623275645849,
+   "purity": 0.782051282051282,
+   "k": 26.0,
+   "writer_leak_nmi": 0.08774118650792524,
+   "writer_leak_within_class": NaN,
+   "seconds": 15.929036378860474,
+   "n_pairs": 3088,
+   "components": 1,
+   "mean_shrink_same": 1.0000000001560003,
+   "mean_shrink_diff": 1.0,
+   "between_class_edge_frac": 0.4361210601879963
+  },
+  "ogsc_transductive": {
+   "acc": 0.8653846153846154,
+   "nmi": 0.9337428392781278,
+   "ari": 0.8069863346001456,
+   "purity": 0.8910256410256411,
+   "k": 26.0,
+   "writer_leak_nmi": 0.0392682654686064,
+   "writer_leak_within_class": NaN,
+   "seconds": 394.1604826450348,
+   "n_pairs": 9794,
+   "components": 1,
+   "mean_shrink_same": 0.48803617735933374,
+   "mean_shrink_diff": 0.5800008868617369,
+   "between_class_edge_frac": 0.11216695783634298
+  }
+ }
+}

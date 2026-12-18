@@ -1,0 +1,67 @@
+{
+ "config": {
+  "omniglot": null,
+  "femnist": null,
+  "femnist_kind": "upper",
+  "femnist_writers": 30,
+  "femnist_per": 1,
+  "alphabets": [
+   "Latin"
+  ],
+  "uthcd": "/kaggle/input/datasets/faizalhajamohideen/uthcdtamil-handwritten-database/uTHCD_a(70-30-split)",
+  "uthcd_writers": 40,
+  "synthetic_writers": 0,
+  "synthetic_strength": 1.0,
+  "train_writers": 0.7,
+  "seed": 1,
+  "grid": 8,
+  "n_orient": 2,
+  "variants": [
+   "ogsc_transductive"
+  ],
+  "s2_rule": 0.5,
+  "knn": 6,
+  "n_outer": 3,
+  "out": "runs/experiments/uthcd_seed1",
+  "results_name": "results_ogsc_transductive.json"
+ },
+ "K": 156,
+ "n_test": 1872,
+ "baselines": {
+  "pixel_kmeans": {
+   "acc": 0.43536324786324787,
+   "nmi": 0.7293875329717453,
+   "ari": 0.25891576691357066,
+   "purity": 0.4706196581196581,
+   "k": 156.0,
+   "writer_leak_nmi": 0.10438059225210218,
+   "writer_leak_within_class": NaN
+  },
+  "varifold_kmeans_gauge": {
+   "acc": 0.6063034188034188,
+   "nmi": 0.8393700856398517,
+   "ari": 0.493314921157641,
+   "purity": 0.6501068376068376,
+   "k": 156.0,
+   "writer_leak_nmi": 0.07746309104688182,
+   "writer_leak_within_class": NaN
+  }
+ },
+ "ogsc": {
+  "ogsc_transductive": {
+   "acc": 0.8279914529914529,
+   "nmi": 0.9262305505354632,
+   "ari": 0.7433361097265581,
+   "purity": 0.8408119658119658,
+   "k": 156.0,
+   "writer_leak_nmi": 0.040002146006876405,
+   "writer_leak_within_class": NaN,
+   "seconds": 4910.504278182983,
+   "n_pairs": 128700,
+   "components": 2,
+   "mean_shrink_same": 0.6684307933868865,
+   "mean_shrink_diff": 0.7224069476073461,
+   "between_class_edge_frac": 0.18706583134187743
+  }
+ }
+}

@@ -1,0 +1,7 @@
+wsog {'acc': 0.645, 'nmi': 0.759, 'ari': 0.487, 'purity': 0.667, 'k': 26.0, 'writer_leak_nmi': 0.131, 'writer_leak_within_class': nan, 'seconds': 603.308, 'n_pairs': 5000, 'components': 1, 'mean_shrink_same': 0.528, 'mean_shrink_diff': 0.639, 'between_class_edge_frac': 0.457}
+wsog_transductive {'acc': 0.722, 'nmi': 0.81, 'ari': 0.574, 'purity': 0.748, 'k': 26.0, 'writer_leak_nmi': 0.089, 'writer_leak_within_class': nan, 'seconds': 1962.54, 'n_pairs': 16186, 'components': 1, 'mean_shrink_same': 0.502, 'mean_shrink_diff': 0.63, 'between_class_edge_frac': 0.243}
+ogsc {'acc': 0.65, 'nmi': 0.762, 'ari': 0.482, 'purity': 0.671, 'k': 26.0, 'writer_leak_nmi': 0.117, 'writer_leak_within_class': nan, 'seconds': 200.974, 'n_pairs': 5000, 'components': 1, 'mean_shrink_same': 0.546, 'mean_shrink_diff': 0.64, 'between_class_edge_frac': 0.471}
+ogsc_euclid_graph {'acc': 0.573, 'nmi': 0.696, 'ari': 0.364, 'purity': 0.577, 'k': 26.0, 'writer_leak_nmi': 0.152, 'writer_leak_within_class': nan, 'seconds': 24.916, 'n_pairs': 5000, 'components': 1, 'mean_shrink_same': 1.0, 'mean_shrink_diff': 1.0, 'between_class_edge_frac': 0.535}
+ogsc_transductive {'acc': 0.709, 'nmi': 0.809, 'ari': 0.57, 'purity': 0.726, 'k': 26.0, 'writer_leak_nmi': 0.096, 'writer_leak_within_class': nan, 'seconds': 649.549, 'n_pairs': 16186, 'components': 1, 'mean_shrink_same': 0.509, 'mean_shrink_diff': 0.63, 'between_class_edge_frac': 0.251}
+pixel_kmeans 0.295
+varifold_kmeans_gauge 0.504

@@ -1,0 +1,3 @@
+ogsc {'acc': 0.789, 'nmi': 0.904, 'ari': 0.688, 'purity': 0.803, 'k': 156.0, 'writer_leak_nmi': 0.051, 'writer_leak_within_class': nan, 'seconds': 1362.991, 'n_pairs': 37846, 'components': 2, 'mean_shrink_same': 0.655, 'mean_shrink_diff': 0.714, 'between_class_edge_frac': 0.316}
+pixel_kmeans 0.479
+varifold_kmeans_gauge 0.645
