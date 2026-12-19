@@ -73,6 +73,7 @@ leakage: [runs/experiments/summary.md](runs/experiments/summary.md); analysis:
 | SimCLR + spectral | yes | 0.891 ± 0.028 | 0.877 ± 0.013 | 0.769 ± 0.028 | 0.831 ± 0.055 | 0.945 ± 0.002 (5/5 above WSOG) |
 | SimCLR + spectral + writer cannot-link | yes | 0.925 ± 0.035 (n.s.) | n/a | 0.799 ± 0.029 (p = 0.049) | n/a | **0.949 ± 0.003** |
 | DINOv2 + spectral, transductive | pretrained | 0.786 ± 0.021 | 0.763 ± 0.029 | 0.670 ± 0.018 | 0.705 ± 0.062 | 0.853 ± 0.009 |
+| TEMI on DINOv2, transductive | yes | 0.777 ± 0.015 | 0.758 ± 0.032 | 0.651 ± 0.027 | 0.664 ± 0.050 | 0.804 ± 0.008 |
 | tangent distance + spectral | no | 0.759 ± 0.054 | 0.744 ± 0.021 | 0.593 ± 0.028 | 0.567 ± 0.063 | 0.902 ± 0.007 |
 | IIC | yes | 0.585 ± 0.046 | 0.617 ± 0.020 | 0.486 ± 0.062 | 0.524 ± 0.096 | 0.754 ± 0.006 |
 | *SupCon (uses labels, reference only)* | *yes* | *0.955 ± 0.016* | *0.942 ± 0.014* | *0.963 ± 0.018* | *0.979 ± 0.020* | *0.994 ± 0.001* |
@@ -83,7 +84,7 @@ leakage: [runs/experiments/summary.md](runs/experiments/summary.md); analysis:
 - On 156 Tamil characters WSOG is above SCAN in 5/5 splits, but below SimCLR features pretrained on
   48,674 Tamil glyphs of other writers (5/5 splits): with a large corpus of the same script, learned
   features win.
-- WSOG beats every untrained or pretrained-only baseline (DINOv2, tangent distance, HOG) in every seed
+- WSOG beats every untrained or pretrained-only baseline (DINOv2, TEMI on DINOv2, tangent distance, HOG) in every seed
   of every setting.
 - Orbit alignment is the main ingredient (+0.05 to +0.11 NMI over the same graph without it). Writer synchronization adds a small gain that grows with how strongly writers
   differ in style ([runs/style_sweep/](runs/style_sweep/)).
@@ -107,7 +108,7 @@ WSOG/
 │   ├── run_orbitgraph.py    WSOG / OGSC / WSCC on one split
 │   ├── run_experiment.py    OT-WG and its ablations on one split
 │   ├── deep_baselines.py    SimCLR, SupCon, SCAN, IIC (PyTorch)
-│   ├── extra_baselines.py   HOG, tangent distance, DINOv2, writer cannot-link baselines
+│   ├── extra_baselines.py   HOG, tangent distance, DINOv2, TEMI, writer cannot-link baselines
 │   ├── summarize_all.py     results table over seeds
 │   ├── review_run.py        per-round convergence, HOG baselines, confusion (FEMNIST)
 │   ├── mnist_proxy_run.py   MNIST with proxy writers

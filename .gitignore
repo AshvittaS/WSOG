@@ -31,5 +31,6 @@ papers/**/*.pdf
 # Journal manuscript (unpublished; kept locally until it is accepted)
 papers/Pattern_Recongition/
 
+papers/
 
 /*docs

@@ -1,0 +1,22 @@
+{
+ "temi_dino_transductive": {
+  "acc": 0.530982905982906,
+  "nmi": 0.7989867603064845,
+  "ari": 0.409924644312261,
+  "purity": 0.5491452991452992,
+  "k": 154.0,
+  "writer_leak_nmi": 0.09089548238226097,
+  "writer_leak_within_class": NaN,
+  "seconds": 217.552734375
+ },
+ "temi_dino": {
+  "acc": 0.5096153846153846,
+  "nmi": 0.7826013128867776,
+  "ari": 0.37472632808304346,
+  "purity": 0.5288461538461539,
+  "k": 153.0,
+  "writer_leak_nmi": 0.0942544774606544,
+  "writer_leak_within_class": NaN,
+  "seconds": 216.58062767982483
+ }
+}
