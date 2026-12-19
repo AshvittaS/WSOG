@@ -62,8 +62,7 @@ that are never evaluated (up to 60,000 glyphs), or the other 29 Omniglot backgro
 
 10 seeds per setting (5 for Tamil), test writers never seen, NMI mean ± sd. "p" is a paired Wilcoxon signed-rank test of
 WSOG (transductive) against the method over the 10 seeds. Full tables, including ACC, ARI and writer
-leakage: [runs/experiments/summary.md](runs/experiments/summary.md); analysis:
-[docs/analysis/BENCHMARK.md](docs/analysis/BENCHMARK.md).
+leakage: [runs/experiments/summary.md](runs/experiments/summary.md).
 
 | method | trained? | Omniglot drawers | Omniglot synthetic | FEMNIST capitals | FEMNIST digits | Tamil (uTHCD) |
 |---|---|---|---|---|---|---|
@@ -80,7 +79,7 @@ leakage: [runs/experiments/summary.md](runs/experiments/summary.md); analysis:
 
 - WSOG, which has no training, is the best **unsupervised** method on Omniglot (beats SCAN in 10/10 and
   8/10 seeds) and on FEMNIST capitals (tied with SCAN, ahead of every other method). On FEMNIST digits
-  SCAN is better in 10/10 seeds; see [docs/analysis/DIGITS_GAP.md](docs/analysis/DIGITS_GAP.md).
+  SCAN is better in 10/10 seeds.
 - On 156 Tamil characters WSOG is above SCAN in 5/5 splits, but below SimCLR features pretrained on
   48,674 Tamil glyphs of other writers (5/5 splits): with a large corpus of the same script, learned
   features win.
@@ -114,14 +113,10 @@ WSOG/
 │   ├── mnist_proxy_run.py   MNIST with proxy writers
 │   ├── review_aggregate.py  summary of the two scripts above
 │   ├── neighbour_purity.py  kNN purity of SimCLR vs orbit neighbours
-│   └── ablation_table.py    paired ablation table -> docs/analysis/ABLATIONS.md
+│   └── ablation_table.py    paired ablation table
 ├── tests/                   numerical checks of the propositions (run as scripts)
 ├── notebooks/
 │   └── experiments.ipynb    the full pipeline: data, baselines, WSOG, analysis
-├── docs/
-│   ├── DESIGN.md            method, proofs, protocol and results
-│   ├── IMPLEMENTATION_NOTES.md  issues found in the math while implementing, and fixes
-│   └── analysis/            write-ups: ablations, convergence, digits gap, purity
 ├── runs/                    stored results (JSON + Markdown summaries)
 │   ├── experiments/         main benchmark, 4 settings x 10 seeds + Tamil x 5 seeds
 │   ├── style_sweep/         writer-style strength sweep
